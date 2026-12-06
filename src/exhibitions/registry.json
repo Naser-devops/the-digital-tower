@@ -1,0 +1,279 @@
+{
+  "profile.Timeline": {
+    "title": "Naser Bader",
+    "summary": "Junior full-stack developer based in Amman, Jordan.",
+    "sections": {
+      "Education": "2024–2026 · Diploma in Information Security and Networks, Al-Khwarizmi College.",
+      "Training": "September 2026 · Full-stack web development trainee at Orange Coding Academy. Project-based work covers database design, API development and Agile collaboration."
+    },
+    "technologies": [
+      "PHP",
+      "Laravel",
+      "React",
+      "MySQL"
+    ]
+  },
+  "profile.Certificates": {
+    "title": "Learning record",
+    "summary": "Two course completions issued through Coursera by Amazon Web Services.",
+    "links": [
+      [
+        "Architecting Solutions on AWS",
+        "https://coursera.org/verify/5PPJRU3QGFMA"
+      ],
+      [
+        "Building Data Lakes on AWS",
+        "https://coursera.org/verify/TIQD19WU2YO4"
+      ]
+    ]
+  },
+  "profile.CV": {
+    "title": "Curriculum vitae",
+    "download": "/portfolio/Naser-Bader-CV.pdf",
+    "summary": "Naser Bader’s CV brings together his education, technical training and selected projects."
+  },
+  "project.Aurelis": {
+    "title": "Aurelis",
+    "summary": "A cinematic real estate portfolio with a browsable residence collection and individual property stories.",
+    "sections": {
+      "Design problem": "Give visitors a continuous visual introduction to the properties while keeping individual residences directly accessible.",
+      "Implementation": "Laravel routes render Blade collection and residence views from a common fixture catalogue. The property slug identifies each residence.",
+      "Contribution": "Individual project. Naser built the scroll-driven presentation and reusable responsive components."
+    },
+    "technologies": [
+      "Laravel",
+      "Blade",
+      "GSAP",
+      "ScrollTrigger"
+    ],
+    "gallery": [
+      [
+        "aurelis-collection.jpg",
+        "Residence collection, desktop"
+      ],
+      [
+        "aurelis-residence.jpg",
+        "The Metropolitan, residence detail"
+      ]
+    ]
+  },
+  "project.StackHouse": {
+    "title": "Stack House",
+    "summary": "A burger storefront that connects a scroll-driven assembly sequence with a menu, product pages and cart.",
+    "sections": {
+      "Implementation": "Separate JavaScript modules manage the catalogue, shopping cart, checkout validation and motion sequence."
+    },
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "gallery": [
+      [
+        "stack-menu.jpg",
+        "Menu, desktop"
+      ],
+      [
+        "stack-product.jpg",
+        "Product detail, desktop"
+      ]
+    ]
+  },
+  "project.Velora": {
+    "title": "Velora",
+    "summary": "A fragrance storefront combining a cinematic product presentation with customer accounts and an administration area.",
+    "sections": {
+      "Implementation": "PHP handles customer and shop operations. The browser presentation combines JavaScript animation and WebGL.",
+      "Contribution": "Individual full-stack project. Naser built the storefront, shopping flow and order management."
+    },
+    "technologies": [
+      "PHP",
+      "MySQL",
+      "GSAP",
+      "Three.js"
+    ],
+    "links": [
+      [
+        "Project repository",
+        "https://github.com/Naser-devops/Velora-Parfum"
+      ]
+    ]
+  },
+  "project.YallaCar": {
+    "title": "Yalla Car",
+    "summary": "An academic rental marketplace for customers and rental companies.",
+    "sections": {
+      "Problem": "Rental companies need one place to publish vehicles and customers need a way to search and reserve them.",
+      "Solution": "A role-based marketplace connects vehicle search and booking with company verification, payments and refunds in Stripe test mode.",
+      "Contribution": "Naser designed the customer, company and administrator workflows and integrated the test payment lifecycle."
+    },
+    "technologies": [
+      "Laravel",
+      "Blade",
+      "Sanctum",
+      "MariaDB",
+      "Stripe"
+    ],
+    "links": [
+      [
+        "Project repository",
+        "https://github.com/Naser-devops/yalla-car"
+      ]
+    ],
+    "gallery": [
+      [
+        "yalla-cars.jpg",
+        "Public vehicle catalogue, desktop"
+      ],
+      [
+        "yalla-home.jpg",
+        "Arabic marketplace home with test inventory, desktop"
+      ]
+    ]
+  },
+  "project.Taqweem": {
+    "title": "Taqweem",
+    "summary": "A team-built dental clinic management platform.",
+    "sections": {
+      "Contribution": "As full-stack developer and Product Owner, Naser implemented frontend and clinic CRUD workflows, resolved bugs and coordinated requirements and priorities."
+    },
+    "technologies": [
+      "Laravel",
+      "PHP",
+      "MySQL"
+    ],
+    "links": [
+      [
+        "Team repository",
+        "https://github.com/Adel-H-Hasan/clinic_dental"
+      ]
+    ]
+  },
+  "project.GymReserve": {
+    "title": "Gym Reserve",
+    "summary": "A sports class reservation system for members and gym administrators.",
+    "sections": {
+      "Problem": "Members need to find open sessions and follow a reservation through approval.",
+      "Solution": "The member interface lists sessions and reservation status. Administrators manage classes and incoming requests.",
+      "Architecture": "The documented deployment uses a PHP web server on EC2 and a private MySQL database on Amazon RDS."
+    },
+    "technologies": [
+      "PHP",
+      "MVC",
+      "MySQL",
+      "AWS"
+    ],
+    "gallery": [
+      [
+        "gym-home.jpg",
+        "Member landing page"
+      ],
+      [
+        "gym-classes.jpg",
+        "Available training sessions"
+      ]
+    ]
+  },
+  "project.StudentHub": {
+    "title": "StudentHub",
+    "summary": "A course-management application with student enrolment and administrative course tools.",
+    "sections": {
+      "Implementation": "PHP pages separate course browsing and enrolment from course editing and user-role management."
+    },
+    "technologies": [
+      "PHP",
+      "SQL"
+    ]
+  },
+  "project.ProfitMaster": {
+    "title": "ProfitMaster",
+    "summary": "",
+    "unpublished": true
+  },
+  "engineering.API": {
+    "title": "Rental marketplace API",
+    "summary": "The Yalla Car API supports authenticated rental workflows alongside its Blade web interface.",
+    "sections": {
+      "Implementation": "Sanctum authenticates API clients. Role checks separate customer, company and administrator operations."
+    },
+    "technologies": [
+      "Laravel Sanctum",
+      "REST",
+      "Postman"
+    ]
+  },
+  "cloud.AWS": {
+    "title": "High availability on AWS",
+    "summary": "A cloud infrastructure project spanning two Availability Zones and four public and private subnets.",
+    "sections": {
+      "Architecture": "An Application Load Balancer distributes traffic to EC2 instances managed by Auto Scaling. Security groups and subnet boundaries restrict access.",
+      "Contribution": "Naser deployed the infrastructure and configured balancing, scaling and segmentation."
+    },
+    "technologies": [
+      "VPC",
+      "EC2",
+      "ALB",
+      "Auto Scaling"
+    ],
+    "links": [
+      [
+        "Infrastructure repository",
+        "https://github.com/Naser-devops/aws-high-availability-infrastructure"
+      ]
+    ]
+  },
+  "cloud.Monitoring": {
+    "title": "Observing the café",
+    "summary": "An AWS Academy training environment traces a scheduled café sales report from invocation to delivery.",
+    "sections": {
+      "Investigation": "The first report failed with an empty response. The lab records the CloudWatch logs from the failed and successful runs, followed by the delivered sales report."
+    },
+    "technologies": [
+      "CloudWatch Logs",
+      "Lambda",
+      "EventBridge",
+      "SNS"
+    ]
+  },
+  "security.Networking": {
+    "title": "Network boundaries",
+    "summary": "Network segmentation in the high-availability infrastructure project separates public and private workloads.",
+    "sections": {
+      "Education": "Diploma in Information Security and Networks, Al-Khwarizmi College.",
+      "Skills": "TCP/IP, subnetting, DNS, DHCP, routing and switching."
+    }
+  },
+  "security.Lab": {
+    "title": "Security laboratory",
+    "summary": "",
+    "unpublished": true
+  },
+  "profile.Contact": {
+    "title": "Professional contact",
+    "summary": "Contact Naser about full-stack development and cloud infrastructure.",
+    "links": [
+      [
+        "Email Naser",
+        "mailto:naser.b.pro@gmail.com"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/naser-cloud/"
+      ]
+    ]
+  },
+  "profile.Social": {
+    "title": "Professional profiles",
+    "summary": "Find Naser’s published work and professional profile.",
+    "links": [
+      [
+        "GitHub",
+        "https://github.com/Naser-devops"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/naser-cloud/"
+      ]
+    ]
+  }
+}

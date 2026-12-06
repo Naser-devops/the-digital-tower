@@ -1,0 +1,164 @@
+{
+  "master_sha256": "b1f89c5a8bc5aca1658575fa97d077b9ab3f9648e419a52ec1d23877512b347c",
+  "coordinate_system": "metres, glTF Y-up, common origin",
+  "assets": {
+    "collision_proxies.glb": {
+      "bytes": 506800,
+      "sha256": "1babbb56e51a24739c5c43c32ce9c5f57be7c450321e6101908d2e84de3e4715",
+      "nodes": 116,
+      "meshes": 116,
+      "embedded_images": 0,
+      "motion_channels": 0,
+      "materials": 2,
+      "source_collections": [
+        "collision_proxies"
+      ]
+    },
+    "dynamic_collision.glb": {
+      "bytes": 519132,
+      "sha256": "f2744e175f713d5450f4e4b19444121f148a1d14aa42781b77ba28d5c87bdaa1",
+      "nodes": 31,
+      "meshes": 31,
+      "embedded_images": 0,
+      "motion_channels": 31,
+      "materials": 2,
+      "source_collections": [
+        "dynamic_collision"
+      ]
+    },
+    "fitout_collision.glb": {
+      "bytes": 179668,
+      "sha256": "c928e0907d689feea467617d63d3b608c07725f734d3baa12dc2737d817af1f3",
+      "source_master_sha256": "528c64f5641124018262185de4d0cbc6ca30fcd3f820b1f4d38e93a70fcdf63a",
+      "nodes": 17,
+      "meshes": 17,
+      "materials": 0,
+      "embedded_images": 0,
+      "motion_channels": 0,
+      "source_collections": [
+        "V2_Reception_Lounge",
+        "V2_Reception_Planting",
+        "V2_Exterior_Landscape",
+        "V2_Reception_Concierge",
+        "floor_06_rooftop"
+      ],
+      "derivation": "Planar convex hull of actual object vertices, extrusion between source min/max height. Individual rooftop planter components extracted by topology."
+    },
+    "floor_01_reception.glb": {
+      "bytes": 20977768,
+      "sha256": "125a5c6ef5b4dadc32f471f1067b326158f3bc4f73537f9391604b674a7cc0f8",
+      "nodes": 1029,
+      "meshes": 1024,
+      "embedded_images": 11,
+      "motion_channels": 0,
+      "materials": 31,
+      "source_collections": [
+        "floor_01_reception",
+        "V2_Reception_Architecture",
+        "V2_Reception_Concierge",
+        "V2_Reception_Feature_Wall",
+        "V2_Reception_Lounge",
+        "V2_Reception_Planting"
+      ]
+    },
+    "floor_02_creative.glb": {
+      "bytes": 6757956,
+      "sha256": "12d2717358237e5a04b255d26d87dc0b02e303f034e4a1ac9dccf0df5979a514",
+      "nodes": 31,
+      "meshes": 22,
+      "embedded_images": 15,
+      "motion_channels": 0,
+      "materials": 37,
+      "source_collections": [
+        "floor_02_creative"
+      ]
+    },
+    "floor_03_backend.glb": {
+      "bytes": 5830780,
+      "sha256": "2a65257a8ec0dd8d04dc84d4b6829f78fd52b6547238f9c8fa8547dcf7fbebcc",
+      "nodes": 46,
+      "meshes": 33,
+      "embedded_images": 15,
+      "motion_channels": 0,
+      "materials": 32,
+      "source_collections": [
+        "floor_03_backend"
+      ]
+    },
+    "floor_04_cloud.glb": {
+      "bytes": 6731296,
+      "sha256": "c2476ebd63b83575ea32e0c0a4a7b22158f8e1ccb11094b26ce4a10f1c4faec9",
+      "nodes": 36,
+      "meshes": 25,
+      "embedded_images": 10,
+      "motion_channels": 0,
+      "materials": 29,
+      "source_collections": [
+        "floor_04_cloud"
+      ]
+    },
+    "floor_05_security.glb": {
+      "bytes": 6988028,
+      "sha256": "2d6b4a355461139ef9427fa4c8d8c9eef9da18ff1359603658d5d7d2fe28bc21",
+      "nodes": 32,
+      "meshes": 22,
+      "embedded_images": 11,
+      "motion_channels": 0,
+      "materials": 34,
+      "source_collections": [
+        "floor_05_security"
+      ]
+    },
+    "floor_06_rooftop.glb": {
+      "bytes": 14283292,
+      "sha256": "3f4352c71f625cdcaaee68fbdcfb0118c422099ec4a1a870ad2d46194d27e632",
+      "nodes": 31,
+      "meshes": 20,
+      "embedded_images": 15,
+      "motion_channels": 0,
+      "materials": 27,
+      "source_collections": [
+        "floor_06_rooftop"
+      ]
+    },
+    "tower_exterior.glb": {
+      "bytes": 10317792,
+      "sha256": "e78171f94e5cb8aae51ef509c79d63c66543ffb0d0560f9e71a166f0a02b35f5",
+      "nodes": 171,
+      "meshes": 163,
+      "embedded_images": 12,
+      "motion_channels": 2,
+      "materials": 37,
+      "source_collections": [
+        "tower_exterior",
+        "V2_Exterior_Arrival"
+      ]
+    },
+    "environment.glb": {
+      "bytes": 28706320,
+      "sha256": "94b1b9be43d6724c3c853451ac99f06cd490fbf031463ed515b2c6e11833071a",
+      "nodes": 1018,
+      "meshes": 991,
+      "embedded_images": 9,
+      "motion_channels": 0,
+      "materials": 60,
+      "source_collections": [
+        "environment",
+        "V2_Exterior_Landscape",
+        "DT_Phase02_City"
+      ]
+    },
+    "elevator.glb": {
+      "bytes": 845148,
+      "sha256": "6e2fae6852dae971c3f87d0d3e0b02a28f49d77fc9977231463c1b2e382ed205",
+      "nodes": 49,
+      "meshes": 42,
+      "embedded_images": 1,
+      "motion_channels": 29,
+      "materials": 8,
+      "source_collections": [
+        "elevator"
+      ]
+    }
+  }
+}

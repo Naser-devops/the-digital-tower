@@ -1,0 +1,522 @@
+{
+  "project": "THE DIGITAL TOWER",
+  "revision": "1.0",
+  "status": "proposed digital blueprint, not construction documentation",
+  "units": "metres",
+  "coordinate_system": {
+    "origin": "front-left at ground level",
+    "x": "right",
+    "y": "rear",
+    "z": "up",
+    "blender_unit_scale": 1
+  },
+  "envelope": {
+    "width": 18,
+    "depth": 14,
+    "height": 26,
+    "corner_radius": 1.4,
+    "slab_thickness": 0.25,
+    "glazing_thickness": 0.12
+  },
+  "roof": {
+    "deck_z": 21,
+    "canopy_bottom_z": 24.8,
+    "canopy_top_z": 25,
+    "railing_height": 1.0
+  },
+  "front_spine_profile_xz": [
+    [
+      0,
+      0
+    ],
+    [
+      2.8,
+      0
+    ],
+    [
+      4.6,
+      8
+    ],
+    [
+      4.2,
+      17
+    ],
+    [
+      5.2,
+      26
+    ],
+    [
+      0,
+      26
+    ]
+  ],
+  "core": {
+    "x": 0.6,
+    "y": 2.0,
+    "width": 3.0,
+    "depth": 10.6,
+    "lift": {
+      "x": 0.9,
+      "y": 5.5,
+      "width": 2.4,
+      "depth": 2.4
+    },
+    "stairs": {
+      "x": 0.9,
+      "y": 8.5,
+      "width": 2.4,
+      "depth": 3.7
+    },
+    "service": {
+      "x": 0.9,
+      "y": 2.3,
+      "width": 2.4,
+      "depth": 2.7
+    },
+    "door_center": [
+      3.6,
+      6.7
+    ],
+    "door_width": 1.4
+  },
+  "circulation": {
+    "x_min": 3.65,
+    "x_max": 17.2,
+    "y_min": 5.8,
+    "y_max": 8.2
+  },
+  "main_entry": {
+    "wall": "front",
+    "x_min": 9,
+    "x_max": 12,
+    "clear_path_x_min": 9.4,
+    "clear_path_x_max": 12
+  },
+  "floor_levels": [
+    {
+      "id": "F01",
+      "name": "Reception",
+      "description": "About / education / certifications",
+      "z": 0,
+      "floor_to_floor_or_canopy_height": 5,
+      "accent": "#B88B49",
+      "camera_arrival": [
+        4.4,
+        7,
+        1.65
+      ],
+      "zones": [
+        {
+          "x": 4.6,
+          "y": 1.0,
+          "width": 3.4,
+          "depth": 2.0,
+          "name": "Reception",
+          "type": "desk",
+          "hotspot": [
+            6.3,
+            2.82,
+            1.4
+          ]
+        },
+        {
+          "x": 12.5,
+          "y": 1.1,
+          "width": 4.2,
+          "depth": 3.7,
+          "name": "Lounge",
+          "type": "soft",
+          "hotspot": [
+            14.6,
+            4.620000000000001,
+            1.4
+          ]
+        },
+        {
+          "x": 4.7,
+          "y": 9.0,
+          "width": 5.0,
+          "depth": 3.7,
+          "name": "Timeline / CV",
+          "type": "display",
+          "hotspot": [
+            7.2,
+            12.52,
+            1.4
+          ]
+        },
+        {
+          "x": 11.1,
+          "y": 9.0,
+          "width": 5.4,
+          "depth": 3.7,
+          "name": "Certificates",
+          "type": "display",
+          "hotspot": [
+            13.8,
+            12.52,
+            1.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "name": "Creative Studio",
+      "description": "Frontend / project gallery",
+      "z": 5,
+      "floor_to_floor_or_canopy_height": 4,
+      "accent": "#8B5CF6",
+      "camera_arrival": [
+        4.4,
+        7,
+        6.65
+      ],
+      "zones": [
+        {
+          "x": 4.7,
+          "y": 1.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Design desks",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            4.62,
+            6.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 1.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Project screens",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            4.62,
+            6.4
+          ]
+        },
+        {
+          "x": 4.7,
+          "y": 9.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Creative lab",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            12.620000000000001,
+            6.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 9.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Showcase",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            12.620000000000001,
+            6.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "name": "Engineering Lab",
+      "description": "Backend / APIs / databases",
+      "z": 9,
+      "floor_to_floor_or_canopy_height": 4,
+      "accent": "#287FC1",
+      "camera_arrival": [
+        4.4,
+        7,
+        10.65
+      ],
+      "zones": [
+        {
+          "x": 4.7,
+          "y": 1.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "API station",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            4.62,
+            10.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 1.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "System diagrams",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            4.62,
+            10.4
+          ]
+        },
+        {
+          "x": 4.7,
+          "y": 9.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Engineering",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            12.620000000000001,
+            10.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 9.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Case studies",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            12.620000000000001,
+            10.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "Cloud Center",
+      "description": "AWS / deployment",
+      "z": 13,
+      "floor_to_floor_or_canopy_height": 4,
+      "accent": "#E18B17",
+      "camera_arrival": [
+        4.4,
+        7,
+        14.65
+      ],
+      "zones": [
+        {
+          "x": 4.7,
+          "y": 1.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Cloud console",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            4.62,
+            14.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 1.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "AWS display",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            4.62,
+            14.4
+          ]
+        },
+        {
+          "x": 4.7,
+          "y": 9.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Rack bank A",
+          "type": "rack",
+          "hotspot": [
+            7.0,
+            12.620000000000001,
+            14.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 9.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Rack bank B",
+          "type": "rack",
+          "hotspot": [
+            13.7,
+            12.620000000000001,
+            14.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "Security Center",
+      "description": "Security / networks",
+      "z": 17,
+      "floor_to_floor_or_canopy_height": 4,
+      "accent": "#15966F",
+      "camera_arrival": [
+        4.4,
+        7,
+        18.65
+      ],
+      "zones": [
+        {
+          "x": 4.7,
+          "y": 1.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Analyst desks",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            4.62,
+            18.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 1.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Threat wall",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            4.62,
+            18.4
+          ]
+        },
+        {
+          "x": 4.7,
+          "y": 9.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Security lab",
+          "type": "desk",
+          "hotspot": [
+            7.0,
+            12.620000000000001,
+            18.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 9.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Network demo",
+          "type": "rack",
+          "hotspot": [
+            13.7,
+            12.620000000000001,
+            18.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "name": "Rooftop",
+      "description": "Contact / CV / opportunities",
+      "z": 21,
+      "floor_to_floor_or_canopy_height": 4,
+      "accent": "#B88B49",
+      "camera_arrival": [
+        4.4,
+        7,
+        22.65
+      ],
+      "zones": [
+        {
+          "x": 4.7,
+          "y": 1.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Lounge",
+          "type": "soft",
+          "hotspot": [
+            7.0,
+            4.62,
+            22.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 1.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Contact / CV",
+          "type": "display",
+          "hotspot": [
+            13.7,
+            4.62,
+            22.4
+          ]
+        },
+        {
+          "x": 4.7,
+          "y": 9.0,
+          "width": 4.6,
+          "depth": 3.8,
+          "name": "Planters",
+          "type": "green",
+          "hotspot": [
+            7.0,
+            12.620000000000001,
+            22.4
+          ]
+        },
+        {
+          "x": 11.0,
+          "y": 9.0,
+          "width": 5.4,
+          "depth": 3.8,
+          "name": "Social links",
+          "type": "soft",
+          "hotspot": [
+            13.7,
+            12.620000000000001,
+            22.4
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "All geometry is a proposed interpretation of approved concept art.",
+    "Rear, side and floor layouts are proposed, not measured.",
+    "Furniture zones are bounding boxes, not final meshes.",
+    "Stairs and elevator are virtual schematic spaces, not real construction designs.",
+    "Blender uses Z-up; glTF export transforms to Y-up."
+  ],
+  "resolved_design": {
+    "authority": "Original artwork for appearance, contract JSON and sheets A01–A06 for dimensions.",
+    "design_revision": "V1.1 digital asset",
+    "adjustments": [
+      "The art has a taller apparent aspect ratio than the orthographic elevations. Retain 18 × 14 × 26 m and use perspective for hero views. Keep the exact six-point front spine profile.",
+      "Use the production palette D4AF77, 8B5CF6, 3B82F6, F59E0B, 10B981, D4AF77 for emitted accents. Keep source accent values in floor_levels for provenance.",
+      "Datums denote top of finish. Slabs extend downward 0.25 m. Plaza grade is -0.87 m, with a final threshold landing at 0.00 m.",
+      "The 2.4 m lift well ends at X 3.30, but the door plane is at 3.60. Retain a solid landing between them. Paired sliding doors give 1.4 m clear width when retracted. Each side uses two 0.35 m telescopic leaves on staggered tracks. Leading leaves travel 0.70 m, follower leaves 0.35 m. Both park inside the specified well width.",
+      "Cut both core apertures through each slab. Use two opposing compact stair flights and a common south landing in the schematic 2.4 × 3.7 m stair bay. This is a virtual secondary route.",
+      "Front glazing breaks at X 9–12 on F01. Entry leaves are modeled in their parked pose. On upper floors use continuous glazing and head/sill rails. Roof uses 1 m glass guards.",
+      "Literal zone hotspots are planning points near zone boundaries. Use those zones for furnishings, use physical display faces for production hotspots and publish approach positions in the interaction manifest.",
+      "The original does not show rear and left details. Continue the spine as a smaller-depth rear blade, use dark rainscreen panels and louvres to the west, and keep the east elevation glazed.",
+      "Open pergola instead of a solid roof plate, with rounded frame top at 25.00 m. Partial pergola beams and slats preserve sky views.",
+      "Schematic displays are original portfolio title cards and illustrative technical graphics. They contain no final project screenshots, certifications or operational telemetry."
+    ]
+  }
+}

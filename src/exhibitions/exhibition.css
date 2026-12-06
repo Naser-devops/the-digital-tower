@@ -1,0 +1,20 @@
+.exhibition{position:fixed;inset:0;margin:auto;width:min(820px,calc(100vw - 44px));max-width:100%;max-height:min(90dvh,1050px);padding:0;overflow:auto;overscroll-behavior:contain;color:#f4efe5;background:#121518;border:1px solid #49433b;color-scheme:dark;font:400 1rem/1.65 Inter,sans-serif}
+.exhibition::backdrop{background:rgb(6 8 10 / 83%)}
+.exhibition article{padding:clamp(22px,5vw,60px)}
+.exhibition header,.exhibition footer,.ex-gallery nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.exhibition header{border-bottom:1px solid #484238;padding-bottom:20px}
+.exhibition header span,.ex-label{color:var(--ex-accent);font-size:.74rem;letter-spacing:.13em;text-transform:uppercase}
+.exhibition header i{display:inline-block;height:.78em;margin:0 .65em;border-left:1px solid currentColor}
+.exhibition button,.exhibition a{color:var(--ex-accent);background:none;border:0;border-bottom:1px solid #6c6152;padding:8px 0;cursor:pointer;font:inherit;font-size:.85rem;text-decoration:none}
+.exhibition :focus-visible{outline:2px solid var(--ex-accent);outline-offset:3px}
+.exhibition button[aria-disabled=true]{opacity:.4;cursor:default}
+.exhibition header button b{padding-left:.5em;font-size:1.1rem}
+.ex-intro{padding-top:clamp(16px,4vw,45px)}
+.exhibition h1{font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(2.75rem,7vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:.2em 0 .4em}
+.ex-intro>p:last-child{font-size:clamp(1.05rem,2vw,1.3rem);max-width:50ch}
+.ex-tech,.ex-gallery figcaption{color:var(--ex-accent);font-size:.82rem}
+.ex-section{border-top:1px solid #383631;display:grid;grid-template-columns:1fr 2.4fr;gap:12px;padding:18px 0}
+.ex-section h2,.ex-section p{font-size:1rem;margin:0}.ex-section h2{font-weight:500;color:var(--ex-accent)}
+.ex-gallery figure{margin:1em 0}.ex-gallery figure a{display:block;border:0}.ex-gallery img{width:100%;display:block}.exhibition footer{justify-content:flex-start;margin-top:28px}
+@media(max-width:560px){.exhibition{width:100vw;max-height:100dvh}.ex-section{grid-template-columns:1fr;gap:4px}.exhibition header{gap:6px}.exhibition header button{font-size:.8rem}}
+.exhibition article{padding-top:0}.exhibition header{position:sticky;top:0;z-index:2;background:#121518;padding-block:15px}.exhibition header button,.exhibition footer a,.ex-gallery button,.ex-gallery-jump{min-height:44px}.ex-gallery-jump{display:inline-flex;align-items:center}.ex-gallery{scroll-margin-top:85px}.ex-gallery a:focus-visible{outline-offset:0}

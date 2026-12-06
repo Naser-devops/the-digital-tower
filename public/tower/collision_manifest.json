@@ -1,0 +1,339 @@
+{
+  "coordinates": "glTF Y-up, metres, world space; Blender (x,y,z) becomes (x,z,-y)",
+  "static_asset": "collision_proxies.glb",
+  "static_nodes": [
+    "Collider_Approach",
+    "Collider_Columns_F01",
+    "Collider_Columns_F02",
+    "Collider_Columns_F03",
+    "Collider_Columns_F04",
+    "Collider_Columns_F05",
+    "Collider_Columns_F06",
+    "Collider_Core_F01",
+    "Collider_Core_F02",
+    "Collider_Core_F03",
+    "Collider_Core_F04",
+    "Collider_Core_F05",
+    "Collider_Core_F06",
+    "Collider_F01_Floor",
+    "Collider_F01_GalleryWall",
+    "Collider_F01_OfficeChair_01",
+    "Collider_F01_Screen_CV",
+    "Collider_F01_Screen_Certificates",
+    "Collider_F01_Screen_Timeline",
+    "Collider_F02_Agave_10",
+    "Collider_F02_CafeTable_09",
+    "Collider_F02_Floor",
+    "Collider_F02_GalleryWall",
+    "Collider_F02_LoungeChair_08",
+    "Collider_F02_OfficeChair_03",
+    "Collider_F02_OfficeChair_04",
+    "Collider_F02_OfficeChair_06",
+    "Collider_F02_Screen_Aurelis",
+    "Collider_F02_Screen_StackHouse",
+    "Collider_F02_Screen_Velora",
+    "Collider_F02_Shelving",
+    "Collider_F02_Sofa_07",
+    "Collider_F02_Workstation_01",
+    "Collider_F02_Workstation_02",
+    "Collider_F02_Workstation_05",
+    "Collider_F03_CafeTable_07",
+    "Collider_F03_Floor",
+    "Collider_F03_GalleryWall",
+    "Collider_F03_LoungeChair_08",
+    "Collider_F03_LoungeChair_09",
+    "Collider_F03_OfficeChair_02",
+    "Collider_F03_OfficeChair_05",
+    "Collider_F03_OfficeChair_06",
+    "Collider_F03_Screen_API",
+    "Collider_F03_Screen_GymReserve",
+    "Collider_F03_Screen_ProfitMaster",
+    "Collider_F03_Screen_StudentHub",
+    "Collider_F03_Screen_Taqweem",
+    "Collider_F03_Screen_YallaCar",
+    "Collider_F03_Workstation_01",
+    "Collider_F03_Workstation_03",
+    "Collider_F03_Workstation_04",
+    "Collider_F04_Floor",
+    "Collider_F04_GalleryWall",
+    "Collider_F04_OfficeChair_02",
+    "Collider_F04_Screen_AWS",
+    "Collider_F04_Screen_Monitoring",
+    "Collider_F04_ServerRack_03",
+    "Collider_F04_ServerRack_04",
+    "Collider_F04_ServerRack_05",
+    "Collider_F04_ServerRack_06",
+    "Collider_F04_ServerRack_07",
+    "Collider_F04_ServerRack_08",
+    "Collider_F04_ServerRack_09",
+    "Collider_F04_ServerRack_10",
+    "Collider_F04_Workstation_01",
+    "Collider_F05_Floor",
+    "Collider_F05_GalleryWall",
+    "Collider_F05_OfficeChair_03",
+    "Collider_F05_OfficeChair_04",
+    "Collider_F05_OfficeChair_06",
+    "Collider_F05_Screen_Lab",
+    "Collider_F05_Screen_Networking",
+    "Collider_F05_ServerRack_07",
+    "Collider_F05_ServerRack_08",
+    "Collider_F05_ServerRack_09",
+    "Collider_F05_Shelving",
+    "Collider_F05_Workstation_01",
+    "Collider_F05_Workstation_02",
+    "Collider_F05_Workstation_05",
+    "Collider_F06_CafeTable_03",
+    "Collider_F06_CafeTable_06",
+    "Collider_F06_Floor",
+    "Collider_F06_LoungeChair_02",
+    "Collider_F06_LoungeChair_05",
+    "Collider_F06_OliveTree_07",
+    "Collider_F06_OliveTree_08",
+    "Collider_F06_OliveTree_09",
+    "Collider_F06_OliveTree_10",
+    "Collider_F06_Screen_CV",
+    "Collider_F06_Screen_Contact",
+    "Collider_F06_Screen_Social",
+    "Collider_F06_Sofa_01",
+    "Collider_F06_Sofa_04",
+    "Collider_Facade_F01",
+    "Collider_Facade_F02",
+    "Collider_Facade_F03",
+    "Collider_Facade_F04",
+    "Collider_Facade_F05",
+    "Collider_Facade_F06",
+    "Collider_Foundation",
+    "Collider_LeftCladding",
+    "Collider_Phase02_ReceptionFitout",
+    "Collider_Plaza_Furniture",
+    "Collider_Plaza_Ground",
+    "Collider_Stair_F01",
+    "Collider_Stair_F02",
+    "Collider_Stair_F03",
+    "Collider_Stair_F04",
+    "Collider_Stair_F05",
+    "Collider_Stair_F06",
+    "Collider_Stair_Guards_F01",
+    "Collider_Stair_Guards_F02",
+    "Collider_Stair_Guards_F03",
+    "Collider_Stair_Guards_F04",
+    "Collider_Stair_Guards_F05"
+  ],
+  "static_shape": "fixed trimesh; preserve concave apertures",
+  "dynamic_asset": "dynamic_collision.glb",
+  "dynamic_bodies": [
+    {
+      "collider": "Collider_Elevator_F01_Door_Left",
+      "target": "Elevator_F01_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F01_Door_Left_Follower",
+      "target": "Elevator_F01_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F01_Door_Right",
+      "target": "Elevator_F01_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F01_Door_Right_Follower",
+      "target": "Elevator_F01_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F02_Door_Left",
+      "target": "Elevator_F02_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F02_Door_Left_Follower",
+      "target": "Elevator_F02_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F02_Door_Right",
+      "target": "Elevator_F02_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F02_Door_Right_Follower",
+      "target": "Elevator_F02_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F03_Door_Left",
+      "target": "Elevator_F03_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F03_Door_Left_Follower",
+      "target": "Elevator_F03_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F03_Door_Right",
+      "target": "Elevator_F03_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F03_Door_Right_Follower",
+      "target": "Elevator_F03_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F04_Door_Left",
+      "target": "Elevator_F04_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F04_Door_Left_Follower",
+      "target": "Elevator_F04_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F04_Door_Right",
+      "target": "Elevator_F04_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F04_Door_Right_Follower",
+      "target": "Elevator_F04_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F05_Door_Left",
+      "target": "Elevator_F05_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F05_Door_Left_Follower",
+      "target": "Elevator_F05_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F05_Door_Right",
+      "target": "Elevator_F05_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F05_Door_Right_Follower",
+      "target": "Elevator_F05_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F06_Door_Left",
+      "target": "Elevator_F06_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F06_Door_Left_Follower",
+      "target": "Elevator_F06_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F06_Door_Right",
+      "target": "Elevator_F06_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_F06_Door_Right_Follower",
+      "target": "Elevator_F06_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_Door_Left",
+      "target": "Elevator_Door_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_Door_Left_Follower",
+      "target": "Elevator_Door_Left_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_Door_Right",
+      "target": "Elevator_Door_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_Door_Right_Follower",
+      "target": "Elevator_Door_Right_Follower",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Elevator_Cabin",
+      "target": "Elevator_Cabin",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Entrance_Left",
+      "target": "Exterior_Entrance_Left",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    },
+    {
+      "collider": "Collider_Entrance_Right",
+      "target": "Exterior_Entrance_Right",
+      "shape": "compound convex parts (connected mesh islands)",
+      "motion": "kinematic position based"
+    }
+  ],
+  "capsule": {
+    "radius_m": 0.245,
+    "eye_height_m": 1.65,
+    "step_height_m": 0.23
+  },
+  "physics": "World alignment at scene origin. Apply animated world transforms to kinematic bodies before stepping physics; disable animation mixer while driven by runtime.",
+  "supplemental_static_asset": "fitout_collision.glb",
+  "supplemental_static_shape": "One fixed convex hull per node. Load alongside collision_proxies.glb.",
+  "supplemental_static_nodes": [
+    "Collider_Arrival_Ficus_00_Fluted_Planter",
+    "Collider_Arrival_Ficus_01_Fluted_Planter",
+    "Collider_Arrival_Ficus_02_Fluted_Planter",
+    "Collider_Arrival_Ficus_03_Fluted_Planter",
+    "Collider_Atria_East_Lounge_Chair",
+    "Collider_Atria_Three_Seat_Sofa",
+    "Collider_Atria_West_Lounge_Chair",
+    "Collider_CV_Integrated_Limestone_Kiosk",
+    "Collider_Ficus_North_Gallery_Fluted_Planter",
+    "Collider_Ficus_South_Lobby_Fluted_Planter",
+    "Collider_Ficus_at_Lounge_Fluted_Planter",
+    "Collider_Low_Basalt_Landscape_Terrace",
+    "Collider_Low_Basalt_Landscape_Terrace.001",
+    "Collider_P02_RoofPot_01",
+    "Collider_P02_RoofPot_02",
+    "Collider_P02_RoofPot_03",
+    "Collider_P02_RoofPot_04"
+  ]
+}

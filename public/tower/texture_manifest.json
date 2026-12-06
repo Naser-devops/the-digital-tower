@@ -1,0 +1,482 @@
+[
+  {
+    "image": "blue_hour.jpg",
+    "file": "textures/blue_hour.jpg",
+    "sha256": "871336bdd222c45cd77ff13609cbd1219228da96f589278af76cc6c462c0157a",
+    "width": 1024,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "District interior plates | cool",
+    "file": "textures/master/District interior plates - cool.png",
+    "sha256": "00f7f5192a6f50c9f2c9d5940a12e0c6cc634d75b0405924d9c876e591837cfa",
+    "width": 384,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "District interior plates | dim",
+    "file": "textures/master/District interior plates - dim.png",
+    "sha256": "50b029b8d89f6762a75f5ab4d94d24bafc058947e099507903ae5f645ac77920",
+    "width": 384,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "District interior plates | warm1",
+    "file": "textures/master/District interior plates - warm1.png",
+    "sha256": "72f40375cf4a645a542ae6b489ede1c29f46c2dbaa06a34a43a2689a892c0778",
+    "width": 384,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "District interior plates | warm2",
+    "file": "textures/master/District interior plates - warm2.png",
+    "sha256": "1c8687626f54d2e7292fd2075f0405de4544129168a000d230c1e67837e60cd7",
+    "width": 384,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F01_Screen_Certificates.jpg",
+    "file": "textures/portfolio/F01_Screen_Certificates.jpg",
+    "sha256": "597d8cd80367e51cc27d5df93c1d24d8df2fbe7d9d0974c06aeb51d62f6cff81",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F01_Screen_CV.jpg",
+    "file": "textures/portfolio/F01_Screen_CV.jpg",
+    "sha256": "e7d2466d8843fdb37af6c21b7da88f36005e7010a5b9c54d29ff6ecd9e3be6ec",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F01_Screen_Timeline.jpg",
+    "file": "textures/portfolio/F01_Screen_Timeline.jpg",
+    "sha256": "da74a9d193e1c3c603780ff0f08d1daae9511cdcad06293702b46e9741f9adb1",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F02_Screen_Aurelis.jpg",
+    "file": "textures/portfolio/F02_Screen_Aurelis.jpg",
+    "sha256": "5826338ccecd28bb4c737be6a596051b31b7dc0cb9d7d4ae78744235528f3a34",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F02_Screen_StackHouse.jpg",
+    "file": "textures/portfolio/F02_Screen_StackHouse.jpg",
+    "sha256": "028ab9a99d360a983e0e1e895321f553287b729f7e069f2e2ea3ae65ab82a9ac",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F02_Screen_Velora.jpg",
+    "file": "textures/portfolio/F02_Screen_Velora.jpg",
+    "sha256": "b58cfd6698b26760c0bde62f1f053d22f21b9b9d363a2c42230ec8a6de2f3f83",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F03_Screen_API.jpg",
+    "file": "textures/portfolio/F03_Screen_API.jpg",
+    "sha256": "08269bb3178e9e14f3919ee6fd7bdc4a3bde277000979da5cd661993151470cc",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F03_Screen_GymReserve.jpg",
+    "file": "textures/portfolio/F03_Screen_GymReserve.jpg",
+    "sha256": "8a7b80443d80179f8b48ed35949fea2a63e80ca254dcd6a840e99acd51e5548e",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F03_Screen_ProfitMaster.jpg",
+    "file": "textures/portfolio/F03_Screen_ProfitMaster.jpg",
+    "sha256": "47c04b89634ab69e24c94bacf58a8f813de0f7515a2c7062dc3330f1a864f7cf",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F03_Screen_StudentHub.jpg",
+    "file": "textures/portfolio/F03_Screen_StudentHub.jpg",
+    "sha256": "c7acda458179deaf5b8acacaf7bfe250a68c2c852a95ff8835b47547d354a45d",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F03_Screen_Taqweem.jpg",
+    "file": "textures/portfolio/F03_Screen_Taqweem.jpg",
+    "sha256": "4d3b97b0852df22b75ca7417f53ad9380a143ebbc0ba74255f772b5f3c28b2fe",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F03_Screen_YallaCar.jpg",
+    "file": "textures/portfolio/F03_Screen_YallaCar.jpg",
+    "sha256": "ab65142b8b7c87760dccd765a55b25170447c57d29cb800d43f9731e6a02447a",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F04_Screen_AWS.jpg",
+    "file": "textures/portfolio/F04_Screen_AWS.jpg",
+    "sha256": "08a3289fd0d7c086eca3676449923c169e160f260c8962f402185fb6a479ab7d",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F04_Screen_Monitoring.jpg",
+    "file": "textures/portfolio/F04_Screen_Monitoring.jpg",
+    "sha256": "08a3289fd0d7c086eca3676449923c169e160f260c8962f402185fb6a479ab7d",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F05_Screen_Lab.jpg",
+    "file": "textures/portfolio/F05_Screen_Lab.jpg",
+    "sha256": "667f4abb3a88abecf68e04cf560e0fecc9a00e1c6347b6b84a302b52a304fae4",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F05_Screen_Networking.jpg",
+    "file": "textures/portfolio/F05_Screen_Networking.jpg",
+    "sha256": "667f4abb3a88abecf68e04cf560e0fecc9a00e1c6347b6b84a302b52a304fae4",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F06_Screen_Contact.jpg",
+    "file": "textures/portfolio/F06_Screen_Contact.jpg",
+    "sha256": "c81e2266e25431183e070194782ee493dd5391fadba9097dab0ca1bc1ca88bd4",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F06_Screen_CV.jpg",
+    "file": "textures/portfolio/F06_Screen_CV.jpg",
+    "sha256": "e7d2466d8843fdb37af6c21b7da88f36005e7010a5b9c54d29ff6ecd9e3be6ec",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "F06_Screen_Social.jpg",
+    "file": "textures/portfolio/F06_Screen_Social.jpg",
+    "sha256": "c81e2266e25431183e070194782ee493dd5391fadba9097dab0ca1bc1ca88bd4",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Ash_veneer_Albedo",
+    "file": "textures/master/P02_Ash_veneer_Albedo.png",
+    "sha256": "cac500fccf189f7a1f2a6f70f1d0a02ea75a66e24793d79ac9ef8e4e6112e6c3",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Ash_veneer_Normal",
+    "file": "textures/master/P02_Ash_veneer_Normal.png",
+    "sha256": "bba541a5bcc02e57a0aadbed833634f742ab8c8bacc8390247eba36eddee0de0",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Bluestone_Albedo",
+    "file": "textures/master/P02_Bluestone_Albedo.png",
+    "sha256": "fb7a10bbe0ff82e9826022681d9138b4da5dc013e63f12521ceab6d5caa0fa74",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Bluestone_Normal",
+    "file": "textures/master/P02_Bluestone_Normal.png",
+    "sha256": "fff01ec485c5cc73dc4bd19c6f3690b27ba1dfaa5f7dd90d252d386b6fb9d7d4",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Heather_plum_Albedo",
+    "file": "textures/master/P02_Heather_plum_Albedo.png",
+    "sha256": "20593ad50bd03ccbf2155417ad61a4761443f10bba336e7bcd064d03ed44d435",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Heather_plum_Normal",
+    "file": "textures/master/P02_Heather_plum_Normal.png",
+    "sha256": "695cc47b17bf597dddba7e2d83709ee512218d4badab7570cc45579b59e3943d",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Linen_sand_Albedo",
+    "file": "textures/master/P02_Linen_sand_Albedo.png",
+    "sha256": "9498cb7cb4fede174a7b4eeebc1e6fd4447f859c17322986d68186212977f105",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Linen_sand_Normal",
+    "file": "textures/master/P02_Linen_sand_Normal.png",
+    "sha256": "695cc47b17bf597dddba7e2d83709ee512218d4badab7570cc45579b59e3943d",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Marine_teak_Albedo",
+    "file": "textures/master/P02_Marine_teak_Albedo.png",
+    "sha256": "0d31cedb2d33f966a95233968e96b81106ae83cdfa628f0af8c4033a7781be07",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Marine_teak_Normal",
+    "file": "textures/master/P02_Marine_teak_Normal.png",
+    "sha256": "bba541a5bcc02e57a0aadbed833634f742ab8c8bacc8390247eba36eddee0de0",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Moss_linen_Albedo",
+    "file": "textures/master/P02_Moss_linen_Albedo.png",
+    "sha256": "58cf7889ef131339057d097a61fd8d5d7313eee22809919556c268cce9e8b68a",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Moss_linen_Normal",
+    "file": "textures/master/P02_Moss_linen_Normal.png",
+    "sha256": "695cc47b17bf597dddba7e2d83709ee512218d4badab7570cc45579b59e3943d",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Smoked_oak_Albedo",
+    "file": "textures/master/P02_Smoked_oak_Albedo.png",
+    "sha256": "7d8c20547ff346bbe9b89892ab91bad6f86712c8e37032c3edf4ca9987a36ba0",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Smoked_oak_Normal",
+    "file": "textures/master/P02_Smoked_oak_Normal.png",
+    "sha256": "bba541a5bcc02e57a0aadbed833634f742ab8c8bacc8390247eba36eddee0de0",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Storm_felt_Albedo",
+    "file": "textures/master/P02_Storm_felt_Albedo.png",
+    "sha256": "2b87676f67e2c2c3531ac1013488c9323bfc5b00da560e9787d0a47fe0d332d7",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Storm_felt_Normal",
+    "file": "textures/master/P02_Storm_felt_Normal.png",
+    "sha256": "695cc47b17bf597dddba7e2d83709ee512218d4badab7570cc45579b59e3943d",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "P02_Travertine_Albedo",
+    "file": "textures/master/P02_Travertine_Albedo.png",
+    "sha256": "179215265430b542b4045bab943620df57b49d468c54aa5f3397ca7ff0449c37",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "P02_Travertine_Normal",
+    "file": "textures/master/P02_Travertine_Normal.png",
+    "sha256": "fff01ec485c5cc73dc4bd19c6f3690b27ba1dfaa5f7dd90d252d386b6fb9d7d4",
+    "width": 512,
+    "height": 512,
+    "color_space": "Non-Color"
+  },
+  {
+    "image": "screen_api.jpg",
+    "file": "textures/master/screen_api.jpg",
+    "sha256": "08269bb3178e9e14f3919ee6fd7bdc4a3bde277000979da5cd661993151470cc",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_aurelis.jpg",
+    "file": "textures/master/screen_aurelis.jpg",
+    "sha256": "5826338ccecd28bb4c737be6a596051b31b7dc0cb9d7d4ae78744235528f3a34",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_aws.jpg",
+    "file": "textures/master/screen_aws.jpg",
+    "sha256": "08a3289fd0d7c086eca3676449923c169e160f260c8962f402185fb6a479ab7d",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_career.jpg",
+    "file": "textures/master/screen_career.jpg",
+    "sha256": "da74a9d193e1c3c603780ff0f08d1daae9511cdcad06293702b46e9741f9adb1",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_cert.jpg",
+    "file": "textures/master/screen_cert.jpg",
+    "sha256": "597d8cd80367e51cc27d5df93c1d24d8df2fbe7d9d0974c06aeb51d62f6cff81",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_contact.jpg",
+    "file": "textures/master/screen_contact.jpg",
+    "sha256": "c81e2266e25431183e070194782ee493dd5391fadba9097dab0ca1bc1ca88bd4",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_cv.jpg",
+    "file": "textures/master/screen_cv.jpg",
+    "sha256": "e7d2466d8843fdb37af6c21b7da88f36005e7010a5b9c54d29ff6ecd9e3be6ec",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_gym.jpg",
+    "file": "textures/master/screen_gym.jpg",
+    "sha256": "8a7b80443d80179f8b48ed35949fea2a63e80ca254dcd6a840e99acd51e5548e",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_profit.jpg",
+    "file": "textures/master/screen_profit.jpg",
+    "sha256": "47c04b89634ab69e24c94bacf58a8f813de0f7515a2c7062dc3330f1a864f7cf",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_soc.jpg",
+    "file": "textures/master/screen_soc.jpg",
+    "sha256": "667f4abb3a88abecf68e04cf560e0fecc9a00e1c6347b6b84a302b52a304fae4",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_stack.jpg",
+    "file": "textures/master/screen_stack.jpg",
+    "sha256": "028ab9a99d360a983e0e1e895321f553287b729f7e069f2e2ea3ae65ab82a9ac",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_student.jpg",
+    "file": "textures/master/screen_student.jpg",
+    "sha256": "c7acda458179deaf5b8acacaf7bfe250a68c2c852a95ff8835b47547d354a45d",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_taqweem.jpg",
+    "file": "textures/master/screen_taqweem.jpg",
+    "sha256": "4d3b97b0852df22b75ca7417f53ad9380a143ebbc0ba74255f772b5f3c28b2fe",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_velora.jpg",
+    "file": "textures/master/screen_velora.jpg",
+    "sha256": "b58cfd6698b26760c0bde62f1f053d22f21b9b9d363a2c42230ec8a6de2f3f83",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "screen_yalla.jpg",
+    "file": "textures/master/screen_yalla.jpg",
+    "sha256": "ab65142b8b7c87760dccd765a55b25170447c57d29cb800d43f9731e6a02447a",
+    "width": 768,
+    "height": 384,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "slate.jpg",
+    "file": "textures/master/slate.jpg",
+    "sha256": "4bcab1c7af939f6508d91eada0a3258d526a4a889943e934a7ee57462f213b37",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "stone.jpg",
+    "file": "textures/master/stone.jpg",
+    "sha256": "e046dbec72008b2d33fd8a2821e6a7cb2924267c2e5b7400c7f1518a6230369a",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  },
+  {
+    "image": "walnut.jpg",
+    "file": "textures/master/walnut.jpg",
+    "sha256": "7435bbab3346130705ca2cd21fc0225016dd188c1633f01fe582e458a4ec6c33",
+    "width": 512,
+    "height": 512,
+    "color_space": "sRGB"
+  }
+]

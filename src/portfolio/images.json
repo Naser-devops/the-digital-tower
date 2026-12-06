@@ -1,0 +1,82 @@
+{
+  "aurelis-collection": {
+    "width": 1440,
+    "height": 900,
+    "widths": [
+      480,
+      900,
+      1440
+    ]
+  },
+  "aurelis-residence": {
+    "width": 1440,
+    "height": 900,
+    "widths": [
+      480,
+      900,
+      1440
+    ]
+  },
+  "gym-classes": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      900,
+      1600
+    ]
+  },
+  "gym-home": {
+    "width": 1600,
+    "height": 1000,
+    "widths": [
+      480,
+      900,
+      1600
+    ]
+  },
+  "stack-menu": {
+    "width": 1440,
+    "height": 900,
+    "widths": [
+      480,
+      900,
+      1440
+    ]
+  },
+  "stack-product": {
+    "width": 1440,
+    "height": 900,
+    "widths": [
+      480,
+      900,
+      1440
+    ]
+  },
+  "yalla-cars": {
+    "width": 1369,
+    "height": 1600,
+    "widths": [
+      480,
+      900,
+      1369
+    ]
+  },
+  "yalla-home": {
+    "width": 752,
+    "height": 1600,
+    "widths": [
+      480,
+      752
+    ]
+  },
+  "aurelis-cover": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      900,
+      1600
+    ]
+  }
+}

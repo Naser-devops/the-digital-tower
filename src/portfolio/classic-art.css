@@ -1,0 +1,119 @@
+/* CLASSIC PORTFOLIO — landing, index, profile and contact compositions.
+   Loaded after editorial.css (base layout/typography). Shares the folio palette so Classic, the reader and the tower read as one identity.
+   Complete with motion off; GSAP (folioMotion.js) adds entrances only. */
+
+.editorial {
+  --ed-night:#080d16;
+  --ed-deep:#0d1522;
+  --ed-hair:#e4c79826;
+  --ed-champagne-dim:#a8916b;
+  --ed-ease:cubic-bezier(.2,.7,.1,1);
+}
+.editorial .ed-label {display:flex;align-items:center;gap:0;font:500 .68rem/1.4 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--metal)}
+.editorial .ed-rule {width:30px;margin-right:14px;background:var(--ed-champagne-dim)}
+
+/* ——— Hero ——— */
+.editorial .hero-type .ed-label {margin-bottom:clamp(18px,2.4vw,34px)}
+.editorial .hero-type h1 {font-weight:400}
+.editorial .ed-role {color:#d4cec3;max-width:30ch}
+.editorial .ed-hero {border-bottom:1px solid var(--ed-hair)}
+.editorial .ed-cover {box-shadow:0 50px 100px -40px #000d,0 0 0 1px #e4c79818}
+.editorial .ed-cover>img {transition:none}
+.editorial .ed-cover:after {inset:46% 0 0;background:linear-gradient(transparent,#05080ed9)}
+.editorial .ed-cover-caption small {letter-spacing:.24em;font-weight:500}
+.editorial .cover-arrow {border-color:#e4c79866;transition:background .35s var(--ed-ease),border-color .35s,transform .5s var(--ed-ease)}
+.editorial .ed-cover:hover .cover-arrow {background:#e4c79822;border-color:var(--metal);transform:translate(3px,-3px)}
+.editorial .ed-primary {background:var(--metal);transition:background .3s,gap .45s var(--ed-ease)}
+.editorial .ed-primary:hover {gap:34px}
+
+/* ——— Selected work features ——— */
+.editorial .ed-work {border-bottom:0}
+.editorial .ed-features {gap:clamp(30px,6vw,110px)}
+.editorial .ed-feature {display:block}
+.editorial .ed-picture {background:var(--ed-deep);box-shadow:0 36px 80px -34px #000d,0 0 0 1px #e4c79814}
+.editorial .ed-feature-kicker {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:clamp(18px,2vw,28px) 0 0;font:500 .66rem/1.4 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--metal)}
+.editorial .ed-feature-kicker span {color:var(--ed-champagne-dim);margin-right:8px}
+.editorial .ed-feature-kicker i {display:inline-block;width:22px;height:1px;background:var(--ed-champagne-dim)}
+.editorial .ed-feature-title {margin:10px 0 8px}
+.editorial .ed-feature-title h3 {font-family:var(--display-editorial);font-weight:400;letter-spacing:-.05em;transition:color .35s}
+.editorial .ed-feature:hover .ed-feature-title h3 {color:var(--metal)}
+.editorial .ed-feature:hover .ed-arrow {transform:translate(4px,-4px)}
+.editorial .ed-arrow {display:inline-block}
+
+/* ——— Project index: numbered rows ——— */
+.editorial .ed-index {border-top:1px solid var(--ed-hair)}
+.editorial .ed-index-title {align-self:start}
+@media(min-width:901px){.editorial .ed-index-title{position:sticky;top:2rem}}
+.editorial .ed-index-title .ed-label {margin-bottom:1rem}
+.editorial .ed-index h2 {margin:0}
+.editorial .ed-index-list {display:grid}
+.editorial .ed-index a {
+  display:grid;grid-template-columns:3rem minmax(0,1.5fr) minmax(0,.9fr) minmax(0,1.1fr) 1.6em;align-items:baseline;gap:16px;
+  padding:clamp(18px,1.9vw,28px) 0;border-top:1px solid var(--ed-hair);color:var(--paper);
+  transition:padding-left .5s var(--ed-ease),color .35s;
+}
+.editorial .ed-index a:last-child {border-bottom:1px solid var(--ed-hair)}
+.editorial .ed-index a:hover {padding-left:12px;color:var(--metal)}
+.editorial .ed-index .ix-no {font:400 .7rem/1 Inter,sans-serif;letter-spacing:.2em;color:var(--ed-champagne-dim)}
+.editorial .ed-index .ix-title {font:400 clamp(1.4rem,2.3vw,2.4rem)/1.1 var(--display-editorial);letter-spacing:-.05em}
+.editorial .ed-index small {font-size:.8rem;line-height:1.4;max-width:none;color:var(--muted)}
+.editorial .ed-index .ix-domain {letter-spacing:.02em}
+.editorial .ed-index .ed-arrow {justify-self:end;color:var(--metal);transition:transform .45s var(--ed-ease)}
+.editorial .ed-index a:hover .ed-arrow {transform:translateX(5px)}
+
+/* ——— Profile ——— */
+.editorial .ed-profile {border-top:1px solid var(--ed-hair);gap:clamp(36px,6vw,110px)}
+.editorial .ed-profile-title .ed-label {margin-bottom:1rem}
+.editorial .ed-profile h2 {margin:0 0 1.2rem}
+.editorial .ed-profile-lede {max-width:26ch;color:#d0cac0;font-size:clamp(1.02rem,1.3vw,1.28rem);line-height:1.5;margin:0}
+.editorial .ed-profile-body {display:grid;gap:clamp(32px,4vw,64px)}
+.editorial .ed-chapter>h3 {display:flex;align-items:center;gap:14px;margin:0 0 clamp(20px,2.6vw,38px);font:500 .68rem/1.4 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--metal)}
+.editorial .ed-chapter>h3::before {content:'';width:28px;height:1px;background:var(--ed-champagne-dim)}
+.editorial .ed-chapter .folio-practice {margin-top:0}
+.editorial .ed-chapter .folio-credentials li {padding-block:clamp(24px,3vw,44px)}
+.editorial .ed-chapter .folio-credentials h2 {font-size:clamp(1.5rem,2.3vw,2.4rem)}
+
+.editorial .ed-studies {list-style:none;margin:0;padding:0;border-top:1px solid var(--ed-hair)}
+.editorial .ed-studies li {display:grid;grid-template-columns:clamp(38px,4.6vw,72px) minmax(0,1fr);column-gap:clamp(10px,1.6vw,26px);padding:clamp(24px,2.8vw,42px) 0;border-bottom:1px solid var(--ed-hair)}
+.editorial .ed-studies .study-no {grid-row:1/3;font:400 .72rem/2.4 Inter;letter-spacing:.2em;color:var(--ed-champagne-dim)}
+.editorial .ed-studies h4 {grid-column:2;margin:0 0 10px;font:400 clamp(1.5rem,2.3vw,2.4rem)/1.12 var(--display-editorial);letter-spacing:-.045em}
+.editorial .ed-studies h4 a {display:inline-flex;align-items:center;gap:14px;min-height:44px;color:var(--paper);transition:color .3s}
+.editorial .ed-studies h4 a:hover {color:var(--metal)}
+.editorial .ed-studies h4 a .ed-arrow {color:var(--metal);transition:transform .45s var(--ed-ease)}
+.editorial .ed-studies h4 a:hover .ed-arrow {transform:translateX(5px)}
+.editorial .ed-studies p {grid-column:2;margin:0;max-width:58ch;color:var(--muted);line-height:1.65}
+
+/* ——— Contact ——— */
+.editorial .ed-footer {padding-block:clamp(64px,8vw,132px) clamp(40px,4vw,64px);align-items:end}
+.editorial .ed-contact {display:grid;gap:clamp(14px,1.6vw,24px)}
+.editorial .ed-contact-lede {max-width:30ch;color:#d0cac0;font-size:clamp(1.05rem,1.5vw,1.45rem);line-height:1.45;margin:0}
+.editorial .email-link {display:inline-flex;align-items:center;gap:.4em;margin:0;font:400 clamp(1.8rem,4.6vw,5rem)/1.05 var(--display-editorial);letter-spacing:-.05em;overflow-wrap:anywhere;transition:color .35s}
+.editorial .email-link .ed-arrow {color:var(--metal);font-size:.6em;transition:transform .5s var(--ed-ease)}
+.editorial .email-link:hover .ed-arrow {transform:translate(6px,-6px)}
+.editorial .ed-footer .ed-inline a {letter-spacing:.04em;border-bottom:1px solid var(--ed-champagne-dim)}
+
+/* ——— Classic study wrapper ——— */
+.editorial .classic-folio {padding-top:clamp(16px,2vw,32px)}
+.editorial .classic-folio .folio-index {letter-spacing:.14em;text-transform:uppercase;font-size:.7rem;font-weight:500}
+
+/* ——— Motion: hero entrance only; scroll entrances belong to GSAP. ——— */
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes ed-rise {from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  .editorial .hero-type>* {animation:ed-rise 1.05s var(--ed-ease) backwards}
+  .editorial .hero-type>:nth-child(2) {animation-delay:.08s}
+  .editorial .hero-type>:nth-child(3) {animation-delay:.2s}
+  .editorial .hero-type>:nth-child(4) {animation-delay:.3s}
+}
+
+/* ——— Responsive ——— */
+@media (max-width:900px) {
+  .editorial .ed-index a {grid-template-columns:2.6rem minmax(0,1.4fr) minmax(0,1fr) 1.6em}
+  .editorial .ed-index .ix-domain {display:none}
+}
+@media (max-width:680px) {
+  .editorial .ed-index a {grid-template-columns:2.2rem minmax(0,1fr) 1.4em;row-gap:4px}
+  .editorial .ed-index .ix-stack {grid-column:2;grid-row:2}
+  .editorial .ed-index .ed-arrow {grid-row:1;grid-column:3}
+  .editorial .ed-profile-lede {max-width:none}
+  .editorial .ed-studies li {grid-template-columns:34px minmax(0,1fr)}
+}

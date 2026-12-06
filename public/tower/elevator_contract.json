@@ -1,0 +1,804 @@
+{
+  "coordinates": "glTF Y-up, metres, world space; Blender (x,y,z) becomes (x,z,-y)",
+  "cabin_node": "Elevator_Cabin",
+  "player_reference": "Elevator_PlayerAttachment",
+  "cabin_outer_dimensions_xyz_blender_m": [
+    2.32,
+    2.3,
+    2.826
+  ],
+  "finished_floor_relative_z": 0,
+  "doorway_clear_m": [
+    1.4,
+    2.38
+  ],
+  "stops": [
+    {
+      "id": "F01",
+      "cabin_base": [
+        2.1,
+        0,
+        -6.7
+      ],
+      "elevation_m": 0,
+      "boarding_eye": [
+        4.4,
+        1.65,
+        -6.7
+      ],
+      "exit_eye": [
+        4.4,
+        1.65,
+        -6.7
+      ],
+      "obstruction_sensor": {
+        "center": [
+          3.36,
+          1.15,
+          -6.7
+        ],
+        "size": [
+          0.6,
+          2.3,
+          1.4
+        ]
+      }
+    },
+    {
+      "id": "F02",
+      "cabin_base": [
+        2.1,
+        5,
+        -6.7
+      ],
+      "elevation_m": 5,
+      "boarding_eye": [
+        4.4,
+        6.65,
+        -6.7
+      ],
+      "exit_eye": [
+        4.4,
+        6.65,
+        -6.7
+      ],
+      "obstruction_sensor": {
+        "center": [
+          3.36,
+          6.15,
+          -6.7
+        ],
+        "size": [
+          0.6,
+          2.3,
+          1.4
+        ]
+      }
+    },
+    {
+      "id": "F03",
+      "cabin_base": [
+        2.1,
+        9,
+        -6.7
+      ],
+      "elevation_m": 9,
+      "boarding_eye": [
+        4.4,
+        10.65,
+        -6.7
+      ],
+      "exit_eye": [
+        4.4,
+        10.65,
+        -6.7
+      ],
+      "obstruction_sensor": {
+        "center": [
+          3.36,
+          10.15,
+          -6.7
+        ],
+        "size": [
+          0.6,
+          2.3,
+          1.4
+        ]
+      }
+    },
+    {
+      "id": "F04",
+      "cabin_base": [
+        2.1,
+        13,
+        -6.7
+      ],
+      "elevation_m": 13,
+      "boarding_eye": [
+        4.4,
+        14.65,
+        -6.7
+      ],
+      "exit_eye": [
+        4.4,
+        14.65,
+        -6.7
+      ],
+      "obstruction_sensor": {
+        "center": [
+          3.36,
+          14.15,
+          -6.7
+        ],
+        "size": [
+          0.6,
+          2.3,
+          1.4
+        ]
+      }
+    },
+    {
+      "id": "F05",
+      "cabin_base": [
+        2.1,
+        17,
+        -6.7
+      ],
+      "elevation_m": 17,
+      "boarding_eye": [
+        4.4,
+        18.65,
+        -6.7
+      ],
+      "exit_eye": [
+        4.4,
+        18.65,
+        -6.7
+      ],
+      "obstruction_sensor": {
+        "center": [
+          3.36,
+          18.15,
+          -6.7
+        ],
+        "size": [
+          0.6,
+          2.3,
+          1.4
+        ]
+      }
+    },
+    {
+      "id": "F06",
+      "cabin_base": [
+        2.1,
+        21,
+        -6.7
+      ],
+      "elevation_m": 21,
+      "boarding_eye": [
+        4.4,
+        22.65,
+        -6.7
+      ],
+      "exit_eye": [
+        4.4,
+        22.65,
+        -6.7
+      ],
+      "obstruction_sensor": {
+        "center": [
+          3.36,
+          22.15,
+          -6.7
+        ],
+        "size": [
+          0.6,
+          2.3,
+          1.4
+        ]
+      }
+    }
+  ],
+  "doors": [
+    {
+      "node": "Elevator_Door_Left",
+      "collider": "Collider_Elevator_Door_Left",
+      "attachment": "Elevator_Cabin",
+      "closed_local": [
+        1.145,
+        0.0,
+        0.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": null
+    },
+    {
+      "node": "Elevator_Door_Left_Follower",
+      "collider": "Collider_Elevator_Door_Left_Follower",
+      "attachment": "Elevator_Cabin",
+      "closed_local": [
+        1.1,
+        0.0,
+        0.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": null
+    },
+    {
+      "node": "Elevator_Door_Right",
+      "collider": "Collider_Elevator_Door_Right",
+      "attachment": "Elevator_Cabin",
+      "closed_local": [
+        1.145,
+        0.0,
+        -0.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": null
+    },
+    {
+      "node": "Elevator_Door_Right_Follower",
+      "collider": "Collider_Elevator_Door_Right_Follower",
+      "attachment": "Elevator_Cabin",
+      "closed_local": [
+        1.1,
+        0.0,
+        -0.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": null
+    },
+    {
+      "node": "Elevator_F01_Door_Left",
+      "collider": "Collider_Elevator_F01_Door_Left",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        0.0,
+        -6.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": "F01"
+    },
+    {
+      "node": "Elevator_F01_Door_Left_Follower",
+      "collider": "Collider_Elevator_F01_Door_Left_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        0.0,
+        -6.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": "F01"
+    },
+    {
+      "node": "Elevator_F01_Door_Right",
+      "collider": "Collider_Elevator_F01_Door_Right",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        0.0,
+        -6.875
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": "F01"
+    },
+    {
+      "node": "Elevator_F01_Door_Right_Follower",
+      "collider": "Collider_Elevator_F01_Door_Right_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        0.0,
+        -7.225
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": "F01"
+    },
+    {
+      "node": "Elevator_F02_Door_Left",
+      "collider": "Collider_Elevator_F02_Door_Left",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        5.0,
+        -6.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": "F02"
+    },
+    {
+      "node": "Elevator_F02_Door_Left_Follower",
+      "collider": "Collider_Elevator_F02_Door_Left_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        5.0,
+        -6.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": "F02"
+    },
+    {
+      "node": "Elevator_F02_Door_Right",
+      "collider": "Collider_Elevator_F02_Door_Right",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        5.0,
+        -6.875
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": "F02"
+    },
+    {
+      "node": "Elevator_F02_Door_Right_Follower",
+      "collider": "Collider_Elevator_F02_Door_Right_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        5.0,
+        -7.225
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": "F02"
+    },
+    {
+      "node": "Elevator_F03_Door_Left",
+      "collider": "Collider_Elevator_F03_Door_Left",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        9.0,
+        -6.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": "F03"
+    },
+    {
+      "node": "Elevator_F03_Door_Left_Follower",
+      "collider": "Collider_Elevator_F03_Door_Left_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        9.0,
+        -6.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": "F03"
+    },
+    {
+      "node": "Elevator_F03_Door_Right",
+      "collider": "Collider_Elevator_F03_Door_Right",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        9.0,
+        -6.875
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": "F03"
+    },
+    {
+      "node": "Elevator_F03_Door_Right_Follower",
+      "collider": "Collider_Elevator_F03_Door_Right_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        9.0,
+        -7.225
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": "F03"
+    },
+    {
+      "node": "Elevator_F04_Door_Left",
+      "collider": "Collider_Elevator_F04_Door_Left",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        13.0,
+        -6.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": "F04"
+    },
+    {
+      "node": "Elevator_F04_Door_Left_Follower",
+      "collider": "Collider_Elevator_F04_Door_Left_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        13.0,
+        -6.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": "F04"
+    },
+    {
+      "node": "Elevator_F04_Door_Right",
+      "collider": "Collider_Elevator_F04_Door_Right",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        13.0,
+        -6.875
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": "F04"
+    },
+    {
+      "node": "Elevator_F04_Door_Right_Follower",
+      "collider": "Collider_Elevator_F04_Door_Right_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        13.0,
+        -7.225
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": "F04"
+    },
+    {
+      "node": "Elevator_F05_Door_Left",
+      "collider": "Collider_Elevator_F05_Door_Left",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        17.0,
+        -6.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": "F05"
+    },
+    {
+      "node": "Elevator_F05_Door_Left_Follower",
+      "collider": "Collider_Elevator_F05_Door_Left_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        17.0,
+        -6.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": "F05"
+    },
+    {
+      "node": "Elevator_F05_Door_Right",
+      "collider": "Collider_Elevator_F05_Door_Right",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        17.0,
+        -6.875
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": "F05"
+    },
+    {
+      "node": "Elevator_F05_Door_Right_Follower",
+      "collider": "Collider_Elevator_F05_Door_Right_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        17.0,
+        -7.225
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": "F05"
+    },
+    {
+      "node": "Elevator_F06_Door_Left",
+      "collider": "Collider_Elevator_F06_Door_Left",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        21.0,
+        -6.525
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.7
+      ],
+      "floor_id": "F06"
+    },
+    {
+      "node": "Elevator_F06_Door_Left_Follower",
+      "collider": "Collider_Elevator_F06_Door_Left_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        21.0,
+        -6.175
+      ],
+      "open_delta": [
+        0,
+        0,
+        0.35
+      ],
+      "floor_id": "F06"
+    },
+    {
+      "node": "Elevator_F06_Door_Right",
+      "collider": "Collider_Elevator_F06_Door_Right",
+      "attachment": "world",
+      "closed_local": [
+        3.49,
+        21.0,
+        -6.875
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.7
+      ],
+      "floor_id": "F06"
+    },
+    {
+      "node": "Elevator_F06_Door_Right_Follower",
+      "collider": "Collider_Elevator_F06_Door_Right_Follower",
+      "attachment": "world",
+      "closed_local": [
+        3.445,
+        21.0,
+        -7.225
+      ],
+      "open_delta": [
+        0,
+        0,
+        -0.35
+      ],
+      "floor_id": "F06"
+    }
+  ],
+  "entry_doors": [
+    {
+      "node": "Exterior_Entrance_Left",
+      "collider": "Collider_Entrance_Left",
+      "closed_local": [
+        9.75,
+        0.0,
+        -0.27
+      ],
+      "open_delta": [
+        -1.54,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "Exterior_Entrance_Right",
+      "collider": "Collider_Entrance_Right",
+      "closed_local": [
+        11.25,
+        0.0,
+        -0.27
+      ],
+      "open_delta": [
+        1.54,
+        0,
+        0
+      ]
+    }
+  ],
+  "entry_clear_m": [
+    3.0,
+    3.12
+  ],
+  "entry_sensor": {
+    "center": [
+      10.5,
+      1.35,
+      -0.27
+    ],
+    "size": [
+      3,
+      2.7,
+      1.15
+    ]
+  },
+  "docking_tolerance_m": 0.008,
+  "assets": [
+    "elevator.glb",
+    "tower_exterior.glb",
+    "dynamic_collision.glb"
+  ],
+  "state_machine": [
+    [
+      "idle",
+      "request",
+      "called"
+    ],
+    [
+      "called",
+      "other stop: doors closed and locked",
+      "travelling"
+    ],
+    [
+      "travelling",
+      "approaching requested elevation",
+      "arriving"
+    ],
+    [
+      "arriving",
+      "docked and stationary",
+      "arrived"
+    ],
+    [
+      "called",
+      "already docked and stationary",
+      "opening"
+    ],
+    [
+      "arrived",
+      "call stop",
+      "opening"
+    ],
+    [
+      "opening",
+      "matching landing and cabin doors fully open",
+      "boarding"
+    ],
+    [
+      "boarding",
+      "destination selected and doorway clear",
+      "closing"
+    ],
+    [
+      "closing",
+      "obstruction sensed",
+      "opening"
+    ],
+    [
+      "closing",
+      "doors closed and interlocks proven",
+      "travelling"
+    ],
+    [
+      "arrived",
+      "destination stop",
+      "opening_at_destination"
+    ],
+    [
+      "opening_at_destination",
+      "fully open",
+      "exiting"
+    ],
+    [
+      "exiting",
+      "passenger clear and dwell elapsed",
+      "closing"
+    ],
+    [
+      "closing",
+      "closed with no pending request",
+      "idle"
+    ]
+  ],
+  "interlocks": [
+    "Open landing doors only when the cabin is docked at that landing and velocity is zero.",
+    "Drive inhibited unless every landing and cabin leaf is at its closed pose and the obstruction sensor is clear.",
+    "While closing, an occupied sensor reopens both sets. Keep moving leaf colliders active throughout travel.",
+    "Attachment follows cabin delta once per physics step. Release only after crossing the open destination sill."
+  ],
+  "panorama": "West cabin wall, west shaft wall and inset west rainscreen vision bay are glazed. Exterior fins, floor edges, guide rails, slabs and datum lines remain in place.",
+  "demo": {
+    "fps": 24,
+    "docked_frames": [
+      1,
+      169,
+      337,
+      505,
+      673,
+      841
+    ],
+    "open_frames": [
+      31,
+      199,
+      367,
+      535,
+      703,
+      871
+    ],
+    "end_frame": 925
+  }
+}
