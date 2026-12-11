@@ -2,6 +2,7 @@ import {useEffect,useLayoutEffect,useRef,useState} from 'react'
 import {useReducedMotion} from '../ui/useReducedMotion'
 import {CaseStudy} from './CaseStudy'
 import {Professional} from './Professional'
+import {appUrl} from '../paths'
 import {exhibitionPath} from '../portfolio/catalog'
 import {SelectedWork} from './Showcase'
 import {catalogue} from './showcaseCatalog'
@@ -40,7 +41,7 @@ export default function Exhibition({id:initial,onClose,fromGallery=false,gallery
     setId(key)
   }
   function leave(){
-    if(!onClose){location.assign('/');return}
+    if(!onClose){location.assign(appUrl('/'));return}
     if(closing.current)return
     const art=fromGallery&&galleryOrigin?.()
     if(!art||matchMedia('(prefers-reduced-motion: reduce)').matches){onClose();return}

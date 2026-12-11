@@ -1,8 +1,11 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
+export const productionBase = '/the-digital-tower/'
+
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({command,isPreview})=>({
+  base:command==='build'||isPreview?productionBase:'/',
   build:{manifest:true},
   plugins:[{
     name:'exclude-owner-provenance',enforce:'pre',
@@ -13,4 +16,4 @@ export default defineConfig({
       return {code:JSON.stringify(entries),map:null}
     }
   },react()],
-})
+}))

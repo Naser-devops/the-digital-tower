@@ -1,3 +1,4 @@
+import {appUrl} from '../paths'
 import {entries,exhibitionPath} from '../portfolio/catalog'
 import {ActionLink,Notes} from './CaseStudy'
 
@@ -47,10 +48,10 @@ export function Professional({id,entry,choose}){
     <section className="folio-mast ex-intro">
       <p className="folio-label">{labels[id]||'Exhibition'}</p><h1 id="ex-title">{entry?.title||'Exhibition unavailable'}</h1>
       <p className="folio-lead">{entry?.summary||(entry?'This exhibition is awaiting publication.':'This address does not match a published exhibition.')}</p>
-      {id==='profile.CV'&&entry.download&&<ActionLink href={entry.download} download>Download CV</ActionLink>}
+      {id==='profile.CV'&&entry.download&&<ActionLink href={appUrl(entry.download)} download>Download CV</ActionLink>}
     </section>
     <div className="folio-detail">
-    {sparse?<ActionLink href="/work" onClick={e=>choose(e,'work')}>Explore published work</ActionLink>
+    {sparse?<ActionLink href={appUrl('/work')} onClick={e=>choose(e,'work')}>Explore published work</ActionLink>
     :diagram?<><Diagram spec={diagram}/><Notes sections={entry.sections}/>{entry.technologies&&<Practice label="Technologies" items={entry.technologies}/>}
       <div className="folio-actions">
       {links.map(([name,url])=><ActionLink key={url} href={url} target="_blank" rel="noreferrer">{name}</ActionLink>)}

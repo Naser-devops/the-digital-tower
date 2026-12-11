@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from 'react'
+import {appUrl} from '../paths'
 import {ProjectImage} from '../portfolio/ProjectArtwork'
 import {ProjectMedia} from '../portfolio/ProjectMedia'
 import {projects,pathFor,exhibitionPath} from '../portfolio/catalog'
@@ -37,7 +38,7 @@ function Evidence({gallery}){
   }
   return <section className="folio-evidence" aria-label="Application screenshots">
     <div className="plate-heading" data-reveal><div><p className="folio-label">Application screenshots</p><h2 aria-live="polite">{caption}</h2></div>{controls()}</div>
-    <a href={'/portfolio/media/'+file} ref={trigger} className="plate-image" data-mask onClick={event=>{
+    <a href={appUrl('/portfolio/media/'+file)} ref={trigger} className="plate-image" data-mask onClick={event=>{
       if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
       event.preventDefault()
       setZoom(true)
@@ -49,7 +50,7 @@ function Evidence({gallery}){
       onKeyDown={event=>{event.stopPropagation();if(event.key==='Escape'){event.preventDefault();setZoom(false)}}}
       onCancel={event=>{event.preventDefault();event.stopPropagation();setZoom(false)}}>
       <div className="plate-toolbar"><span aria-live="polite">{caption}</span>{controls()}<button onClick={()=>setZoom(false)}>Close image ×</button></div>
-      <div className="plate-scroll" tabIndex="0" aria-label="Full-resolution image"><img src={'/portfolio/media/'+file} alt={caption}/></div>
+      <div className="plate-scroll" tabIndex="0" aria-label="Full-resolution image"><img src={appUrl('/portfolio/media/'+file)} alt={caption}/></div>
     </dialog>}
   </section>
 }

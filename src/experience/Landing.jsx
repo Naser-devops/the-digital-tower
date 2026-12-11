@@ -1,6 +1,7 @@
 import {createNavigation} from '../navigation/controller'
 import FloorDirectory from '../navigation/FloorDirectory'
 import {readJSON} from '../tower/assets'
+import {home as classicHome} from '../portfolio/catalog'
 import {lazy,Suspense,Component,useCallback,useEffect,useLayoutEffect,useRef,useState} from 'react'
 import {Canvas} from '@react-three/fiber'
 import {AgXToneMapping,PCFShadowMap} from 'three'
@@ -130,7 +131,7 @@ export default function Landing({initialWork=false}){
   return <main className="release-page" data-inside={isInside} data-phase={phase} data-walk={mode}>
     <div className="release-stage" ref={stage}><section className={'experience phase-'+phase} data-walk={mode}>
     <div className="viewport" role="group" tabIndex={phase==='exterior'||phase==='reception'?0:-1} aria-label={isInside?"Tower interior. Use WASD to walk, hold Shift to sprint and use arrow keys to turn.":"Interactive tower. Drag or use arrow keys to orbit. Press Enter to walk through the entrance."}>
-      <SceneBoundary onError={setFailure}><Canvas frameloop="demand" dpr={[1,1.5]} shadows={{type:PCFShadowMap}} camera={{near:.035,far:850}} gl={{powerPreference:'high-performance',antialias:true,toneMapping:AgXToneMapping,toneMappingExposure:2**.22}} fallback={<p className="unavailable">WebGL 2 is unavailable. <a href="/classic">Open Classic Portfolio</a></p>}>
+      <SceneBoundary onError={setFailure}><Canvas frameloop="demand" dpr={[1,1.5]} shadows={{type:PCFShadowMap}} camera={{near:.035,far:850}} gl={{powerPreference:'high-performance',antialias:true,toneMapping:AgXToneMapping,toneMappingExposure:2**.22}} fallback={<p className="unavailable">WebGL 2 is unavailable. <a href={classicHome}>Open Classic Portfolio</a></p>}>
         <TowerScene view={isInside?1:0} onStatus={setStatus} onError={setFailure} onReady={ready} onShell={exterior} experience={{phase,exteriorPaused:!!exhibit||browsing,reduced,entryPaused,quick,canEnter,onEnter:approach,onHover:setDoorHover,onPhase:setPhase,controlsRef,onExhibit:setExhibit,onMode:setMode,onNear:setNear,onLift:setLift,onFloor:visitFloor,onDiscover:setDiscovered,levels,onFloorChange:setCurrentFloor,navigation}}/>
       </Canvas></SceneBoundary>
     </div>
@@ -140,7 +141,7 @@ export default function Landing({initialWork=false}){
     {!isInside && <section className="hero-copy" aria-labelledby="title">
       <h1 id="title" aria-label="The Digital Tower"><span className="article">The</span><span>Digital</span><span>Tower</span></h1>
       <p className="tagline">Beyond Code. Inside My World.</p>
-      <div className="release-actions">{failure ? <p role="alert">{failure} <a href="/classic">Open Classic Portfolio</a></p> :
+      <div className="release-actions">{failure ? <p role="alert">{failure} <a href={classicHome}>Open Classic Portfolio</a></p> :
       !canEnter ? <div className="loading" role="status"><span>{count===9?'Preparing entrance':'Loading architecture'}</span><progress aria-label="Visual assets prepared" max="9" value={count}/><span>{count} / 9</span></div> :
       <Action ref={button} onClick={explore}><span>Enter the Tower</span><span className="explore-arrow" aria-hidden="true">↗</span></Action>}
       <a href="#work" className="view-work" onClick={showWork}>View My Work <span aria-hidden="true">↓</span></a></div>
@@ -154,7 +155,7 @@ export default function Landing({initialWork=false}){
     {(!exhibit||exhibitOrigin==='directory')&&canEnter&&levels.length>0&&(phase!=='entering'||progress?.id)&&<FloorDirectory onWork={phase==='exterior'?(id,event)=>openProject(event,id,'directory'):undefined} levels={levels} floor={currentFloor} open={directory} progress={progress} phase={phase} paused={phase==='entering'?entryPaused:mode==='paused'} onToggle={toggleDirectory} onGo={visitFloor} onExit={exit}
       onPause={()=>{if(phase==='entering')setEntryPaused(p=>!p);else if(mode==='paused')controlsRef.current?.start(false);else controlsRef.current?.pause()}}
       onCancel={()=>{if(phase==='entering')exit();else{navigation.cancel();controlsRef.current?.focus()}}}/>}
-    {failure&&isInside&&<p className="unavailable" role="alert">{failure} <a href="/classic">Open Classic Portfolio</a></p>}
+    {failure&&isInside&&<p className="unavailable" role="alert">{failure} <a href={classicHome}>Open Classic Portfolio</a></p>}
     </section></div>
     <section id="work" className="release-work-section" ref={work} tabIndex={-1} aria-label="Selected Work" hidden={isInside}>
       {workStarted&&<Suspense fallback={<p role="status">Loading selected work</p>}>
@@ -166,7 +167,7 @@ export default function Landing({initialWork=false}){
           button.current?.focus({preventScroll:true})
           window.scrollTo({top:0,behavior:reduced?'instant':'smooth'})
         }}>↑ Return to tower</a>
-        <a href="/classic">Classic Portfolio ↗</a>
+        <a href={classicHome}>Classic Portfolio ↗</a>
       </footer>
     </section>
   </main>

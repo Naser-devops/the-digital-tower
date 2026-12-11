@@ -1,4 +1,5 @@
 import {CompressedCubeTexture,CubeTexture,DataTexture,HalfFloatType,LinearMipmapLinearFilter,LinearSRGBColorSpace,PMREMGenerator,RGBAFormat,Vector3} from 'three'
+import {appUrl} from '../paths'
 
 export function gradeArchitecture(model){
   const materials=new Set()
@@ -73,7 +74,7 @@ export async function plazaReflection(gl,scene){
     }
     finally{captured?.dispose();cube?.dispose();generator.dispose()}
   }
-  const response=await fetch('/identity/plaza-reflection.rgba16f.gz')
+  const response=await fetch(appUrl('/identity/plaza-reflection.rgba16f.gz'))
   if(!response.ok)throw Error('The plaza reflection could not load.')
   // Some static hosts apply Content-Encoding to .gz files. Fetch has already
   // decoded those responses; hosts serving the file as binary need one pass.

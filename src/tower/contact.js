@@ -1,8 +1,9 @@
 import {DataTexture,LinearFilter,RGBAFormat} from 'three'
+import {appUrl} from '../paths'
 
 let ready
 export function contactAtlas(){
-  return ready??=fetch('/identity/fitout-light.rgba').then(async r=>{
+  return ready??=fetch(appUrl('/identity/fitout-light.rgba')).then(async r=>{
     if(!r.ok)throw Error('Floor contact data could not load')
     const data=new Uint8Array(await r.arrayBuffer())
     if(data.length!==192*192*6*4)throw Error('Invalid floor contact data')

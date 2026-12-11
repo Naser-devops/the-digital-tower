@@ -1,9 +1,10 @@
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import delivery from './delivery.json'
+import {appUrl} from '../paths'
 import { batchStatic } from './batchStatic'
 import { thinGlass } from './thinGlass'
 
-export const root = import.meta.env.BASE_URL + 'tower/'
+export const root = appUrl('/tower/')
 export const readJSON = async name => {
   const res = await fetch(root+name+'.json')
   if (!res.ok) throw Error('Could not load '+name)
@@ -26,7 +27,7 @@ async function readModel(name) {
     for(const image of parser.json.images||[]){
       if(/^F0[1-6]_Screen_[A-Za-z]+$/.test(image.name)){
         delete image.bufferView
-        image.uri=new URL('/portfolio/screens/'+image.name+'.jpg',location.origin).href
+        image.uri=new URL(appUrl('/portfolio/screens/'+image.name+'.jpg'),location.origin).href
       }
     }
     const load = parser.loadImageSource.bind(parser)
